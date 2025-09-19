@@ -2,11 +2,13 @@
 
 ## 1. Instalación del proyecto base con React y typescript
 
+## CREAR UN PROYECTO DESDE 0 CON VITE
+
 ```bash
-npm create vite@latest my-app
-    -React + typescript + swc
-cd my-app
-npm install
+  npm create vite@latest my-app
+  -React + typescript + swc
+  cd my-app
+  npm install
 ```
 
 ## 2. Instala TailwindCSS 4
@@ -136,3 +138,19 @@ Puedes editar los componentes en `components/ui/` y usar las utilidades de Tailw
 
 - [Documentación oficial shadcn/ui](https://ui.shadcn.com/docs/installation)
 - [TailwindCSS 4 Docs](https://tailwindcss.com/docs/installation)
+
+### DESCARGAR EL CODIGO O CLONAR EL REPOSITORIO
+
+- ENTRA EN EL REPOSITORIO
+- BUSCA LA PESTAÑA O BOTON CODE
+- DENTRO DE CODE BUSCAR DOWNLOAD ZIP Y DESCOMPRIMELO EN TU PC Y YA TENDRAS EL CODIGO
+- EN EL TERMINAL NAVEGA AL DIRECTORIO DONDE LO DESCOMPRIMISTE
+  -POR EJEMPLO cd shadcn_guide
+  `npm install ` para instalar las dependencias
+  `npm run dev` para ejecutar el proyecto
+
+### SI TE SIRVE DE ALGO GENIAL! DEJAME ESTRELLAS :)
+
+## SIGUEME EN LINKEDIN Y RECOMIENDA ESTA PEQUEÑA GUIA PARA QUE PUEDA LLEGAR A MAS PERSONAS QUE LA NECESITEN
+
+- [https://www.linkedin.com/in/jose-sanchez-8a11b0314/]
